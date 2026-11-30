@@ -336,3 +336,78 @@
   .menu-section h2{font-size:24px;margin-bottom:16px}
   .menu-section{padding-left:10px;padding-right:10px}
 }
+
+/* ---------- v3: shorter hero, brighter video, calmer section edges ---------- */
+.hero .veil{
+  background:linear-gradient(180deg, rgba(18,10,5,.05) 0%, rgba(18,10,5,.18) 50%, rgba(18,10,5,.62) 100%);
+}
+.hero video{
+  filter:brightness(1.12) contrast(1.06) saturate(1.1);
+  object-position:50% 40%;
+}
+.hero::after{
+  content:"";
+  position:absolute;
+  left:0; right:0; bottom:0;
+  height:90px;
+  z-index:1;
+  pointer-events:none;
+  background:linear-gradient(180deg, rgba(18,10,5,0) 0%, var(--bg) 100%);
+}
+.hero .rule{background:rgba(243,217,164,.14)}
+.hero .scroll{border-color:rgba(243,217,164,.18)}
+.menu-section .veil{
+  background:linear-gradient(180deg, rgba(18,10,5,.30) 0%, rgba(18,10,5,.34) 100%);
+}
+.menu-section video{
+  filter:brightness(1.45) contrast(1.1) saturate(1.15);
+}
+.menu-section::before,
+.menu-section::after{
+  content:"";
+  position:absolute;
+  left:0; right:0;
+  height:110px;
+  z-index:1;
+  pointer-events:none;
+}
+.menu-section::before{
+  top:0;
+  background:linear-gradient(180deg, var(--bg) 0%, rgba(18,10,5,.55) 45%, rgba(18,10,5,0) 100%);
+}
+.menu-section::after{
+  bottom:0;
+  background:linear-gradient(0deg, var(--bg) 0%, rgba(18,10,5,.55) 45%, rgba(18,10,5,0) 100%);
+}
+.topbar, .about{border-color:rgba(184,137,58,.3)}
+@media (max-width:520px){
+  .hero{
+    display:block;
+    min-height:0;
+    height:auto;
+    padding:0 18px 12px;
+  }
+  .hero video{
+    position:relative;
+    inset:auto;
+    display:block;
+    width:calc(100% + 36px);
+    max-width:none;
+    height:auto;
+    margin:0 -18px;
+    aspect-ratio:1920/970;
+    object-fit:contain;
+  }
+  .hero .veil{
+    inset:0 0 auto 0;
+    height:calc(100vw * .505);
+    background:linear-gradient(180deg, var(--bg) 0%, rgba(18,10,5,0) 9%, rgba(18,10,5,0) 82%, var(--bg) 100%);
+  }
+  .hero .inner{margin-top:-4px}
+  .hero::after{display:none}
+  .hero h1{font-size:26px;line-height:1.2}
+  .hero .rule{margin-top:14px}
+  .hero .scroll{margin-top:14px;padding:8px 22px;font-size:16px}
+  .hero::after{height:60px}
+  .menu-section::before,.menu-section::after{height:70px}
+}
