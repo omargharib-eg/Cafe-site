@@ -306,31 +306,32 @@
 .about .info {
   text-align: left;
 }
-/* ---------- Mobile: wider cards, tighter sections ---------- */
+/* ---------- Mobile: three cards per row, tighter sections ---------- */
 @media (max-width:520px){
-  #menu,#coldmenu,#shishamenu{gap:10px}
+  #menu,#coldmenu,#shishamenu{gap:8px}
   #menu > div,
   #coldmenu > div,
   #shishamenu > div[style*="width:230px"]{
-    width:calc(50% - 5px) !important;
+    width:calc((100% - 16px)/3) !important;
     min-height:0 !important;
-    padding:12px 10px !important;
+    padding:8px 6px !important;
+    border-radius:10px !important;
   }
   #menu > div img,
   #coldmenu > div img,
   #shishamenu > div[style*="width:230px"] img{
-    height:88px !important;
-    margin-bottom:6px !important;
+    height:62px !important;
+    margin-bottom:4px !important;
   }
   #menu > div h3,
   #coldmenu > div h3,
   #shishamenu > div[style*="width:230px"] h3{
-    font-size:16px !important;
-    line-height:1.2 !important;
+    font-size:12.5px !important;
+    line-height:1.15 !important;
   }
   #menu > div .sizes,
-  #coldmenu > div .sizes{font-size:13px !important;margin-top:8px !important}
-  .band{height:340px;margin:0 -12px 26px}
-  .menu-section h2{font-size:26px;margin-bottom:18px}
-  .menu-section{padding-left:12px;padding-right:12px}
+  #coldmenu > div .sizes{font-size:11px !important;margin-top:6px !important}
+  .band{height:300px;margin:0 -10px 22px}
+  .menu-section h2{font-size:24px;margin-bottom:16px}
+  .menu-section{padding-left:10px;padding-right:10px}
 }
