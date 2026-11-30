@@ -401,7 +401,7 @@
   .hero .veil{
     inset:0 0 auto 0;
     height:calc(100vw * .505);
-    background:linear-gradient(180deg, var(--bg) 0%, rgba(18,10,5,0) 9%, rgba(18,10,5,0) 82%, var(--bg) 100%);
+    background:linear-gradient(180deg, var(--bg) 0%, rgba(18,10,5,.5) 12%, rgba(18,10,5,0) 26%, rgba(18,10,5,0) 82%, var(--bg) 100%);
   }
   .hero .inner{margin-top:-4px}
   .hero::after{display:none}
@@ -410,4 +410,12 @@
   .hero .scroll{margin-top:14px;padding:8px 22px;font-size:16px}
   .hero::after{height:60px}
   .menu-section::before,.menu-section::after{height:70px}
+}
+
+/* v4: keep only the coffee section bright, cold and shisha calmer */
+#cold video,#shisha video{
+  filter:brightness(1.12) contrast(1.04) saturate(.95);
+}
+#cold .veil,#shisha .veil{
+  background:linear-gradient(180deg, rgba(18,10,5,.58) 0%, rgba(18,10,5,.62) 100%);
 }
