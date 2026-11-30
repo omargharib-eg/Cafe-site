@@ -308,10 +308,11 @@
 }
 /* ---------- Mobile: three cards per row, tighter sections ---------- */
 @media (max-width:520px){
-  #menu,#coldmenu,#shishamenu{gap:8px}
+  #menu,#coldmenu,#shishamenu{gap:8px !important}
+  #shishamenu > div[style*="width: 100%"]{gap:8px !important}
   #menu > div,
   #coldmenu > div,
-  #shishamenu > div[style*="width:230px"]{
+  #shishamenu div[style*="width: 230px"]{
     width:calc((100% - 16px)/3) !important;
     min-height:0 !important;
     padding:8px 6px !important;
@@ -319,13 +320,13 @@
   }
   #menu > div img,
   #coldmenu > div img,
-  #shishamenu > div[style*="width:230px"] img{
+  #shishamenu div[style*="width: 230px"] img{
     height:62px !important;
     margin-bottom:4px !important;
   }
   #menu > div h3,
   #coldmenu > div h3,
-  #shishamenu > div[style*="width:230px"] h3{
+  #shishamenu div[style*="width: 230px"] h3{
     font-size:12.5px !important;
     line-height:1.15 !important;
   }
